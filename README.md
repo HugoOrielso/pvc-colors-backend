@@ -93,6 +93,8 @@ La API queda disponible en `http://localhost:4000/api` como prefijo de las rutas
 
 ## Evidencia para el examen
 
+Consulta la [lista de chequeo con los IDs del examen](docs/lista-examen.md), el [plan de calidad](docs/calidad.md) y el [modelo de amenazas y datos personales](docs/seguridad.md).
+
 | Requisito | Evidencia y alcance |
 | --- | --- |
 | Aplicación ejecutable, REST, persistencia y módulos | Instrucciones de arranque, tabla de rutas, esquema y migraciones de este README |
